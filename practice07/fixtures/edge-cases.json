@@ -1,0 +1,30 @@
+{
+  "students": [
+    { "id": 1, "name": "Олена Кравченко", "group": "456-Д" },
+    { "id": 2, "name": "Максим Гончарук", "group": "456-Д" },
+    { "id": 3, "name": "Ігор Мельниченко", "group": "456-Д" },
+    { "id": 4, "name": "Мар'ян Лук'янов", "group": "456-Д" },
+    { "id": 5, "name": "Тест <script>alert('xss')</script> Студент", "group": "456-Д" },
+    { "id": 6, "name": "Денис Тарасюк", "group": "456-Д" },
+    { "id": 7, "name": "Богдан 100% Відмінник", "group": "456-Д" }
+  ],
+  "grades": [
+    { "studentId": 1, "value": 5 },
+    { "studentId": 1, "value": 4 },
+    { "studentId": 1, "value": 5 },
+    { "studentId": 2, "value": 3 },
+    { "studentId": 2, "value": 4 },
+    { "studentId": 3, "value": 2 },
+    { "studentId": 3, "value": 3 },
+    { "studentId": 3, "value": 3 },
+    { "studentId": 4, "value": 5 },
+    { "studentId": 4, "value": 5 },
+    { "studentId": 5, "value": 4 },
+    { "studentId": 7, "value": 5 },
+    { "studentId": 7, "value": 4 }
+  ],
+  "users": [
+    { "login": "edge_teacher", "password": "Teacher#Edge2026!", "role": "teacher" },
+    { "login": "edge_student", "password": "Student#Edge2026!", "role": "student" }
+  ]
+}
